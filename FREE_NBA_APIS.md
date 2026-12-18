@@ -62,7 +62,7 @@ curl -H "x-apisports-key: YOUR_KEY" \
 
 ### Why API-Sports is Better
 
-1. **Already configured** - Your key: `3708b4f904f898d5ff05f48374385713`
+1. **Already configured** - Your key: `your_api_sports_key_here`
 2. **100 requests/day** - Plenty for fundamental analysis
 3. **More reliable** - Professional API with better uptime
 4. **Same data structure** - Easy to integrate

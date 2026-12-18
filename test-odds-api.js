@@ -1,6 +1,7 @@
 const axios = require('axios');
 
-const API_KEY = 'f6c2bf2c5c0cf752f81685e062b351df';
+require('dotenv').config();
+const API_KEY = process.env.ODDS_API_KEY;
 const BASE_URL = 'https://api.the-odds-api.com/v4';
 
 async function testOddsAPI() {

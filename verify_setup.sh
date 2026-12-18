@@ -10,7 +10,7 @@ else
 fi
 
 # Check API keys are set
-if grep -q "API_SPORTS_KEY=3708b4f904f898d5ff05f48374385713" .env; then
+if grep -Eq "^API_SPORTS_KEY=.+" .env; then
     echo "✅ API-Sports key configured"
 else
     echo "❌ API-Sports key missing"

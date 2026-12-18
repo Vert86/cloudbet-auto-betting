@@ -139,8 +139,8 @@ season: currentSeason - 1 // 2025 season = year 2024
 
 ```bash
 # .env
-API_SPORTS_KEY=3708b4f904f898d5ff05f48374385713  ✅
-BALLDONTLIE_API_KEY=5a7a35bf-80c2-497f-a9c0-6ebb2601b768  ⚠️ Rate limited
+API_SPORTS_KEY=your_api_sports_key_here  ✅
+BALLDONTLIE_API_KEY=your_balldontlie_key_here  ⚠️ Rate limited
 MIN_PREDICTION_CONFIDENCE=0.60  ⚠️ Too high
 ```
 

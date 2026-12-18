@@ -11,7 +11,7 @@ MAX_BETS_PER_DAY=10  # Changed from 3 to 10
 
 ### 2. API-Sports Key Added
 ```env
-API_SPORTS_KEY=3708b4f904f898d5ff05f48374385713
+API_SPORTS_KEY=your_api_sports_key_here
 ```
 
 **Impact:**

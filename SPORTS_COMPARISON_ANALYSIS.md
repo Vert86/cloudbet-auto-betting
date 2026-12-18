@@ -235,8 +235,8 @@ MIN_EDGE_PERCENTAGE=-5.0        ✅ Allows fundamental analysis
 MIN_BOOKMAKERS=0                ✅ Doesn't require other bookmakers
 
 # API Keys
-API_SPORTS_KEY=3708b4f904f898d5ff05f48374385713  ✅ Working
-BALLDONTLIE_API_KEY=5a7a35bf-80c2-497f-a9c0-6ebb2601b768  ⚠️ Rate limited
+API_SPORTS_KEY=your_api_sports_key_here  ✅ Working
+BALLDONTLIE_API_KEY=your_balldontlie_key_here  ⚠️ Rate limited
 ```
 
 ### Sports Enabled ([production-bot.js:28-33](production-bot.js#L28-L33))
